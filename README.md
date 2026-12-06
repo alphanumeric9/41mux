@@ -82,17 +82,17 @@ Truth table for 4:1 Mux is given below
 |1|1|1|1|1|0|1|
 |1|1|1|1|1|1|1|
 
-s1 s0 being 0 0 always output a
-similarly s1 s0 being 0 1 always outputs b
-s1 s0 ~ 1 0 outputs c
-and s1 s0 ~ 1 1 outputs d
-Therefore, from the above truth table we see that a Mux selects "lines" as outputs. 
+s1 s0 being 0 0 always outputs a <br>
+similarly s1 s0 being 0 1 always outputs b <br>
+s1 s0 ~ 1 0 outputs c <br>
+and s1 s0 ~ 1 1 outputs d <br>
+Therefore, from the above truth table we see that a Mux selects "lines" as outputs. <br>
 
 
 ### To run it on your system (Linux)
 Download the Repo/Files and then follow these instructions
 
-Navigate to Current Directory (Where the files are stored) and execute the follwing in any <u>**linux shell**</u>:
+Navigate to Current Directory (where the files are stored) and execute the follwing in any <u>**linux shell**</u>:
 ```shell
 iverilog -o  mux41 mux41.v mux41testbench.v
 sleep 1
